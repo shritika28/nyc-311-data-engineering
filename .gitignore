@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Downloaded datasets
+data/raw/
+data/processed/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
